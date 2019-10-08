@@ -1,4 +1,3 @@
-__NOTOC__
 <h1><center>Organic Chemistry II Synthesis Problem Sets and Solution Videos</center></h1>
 The problem sets below are designed to help students learn the process of organic synthesis.  Each problem set is accompanied by a series of videos documenting the thought process and solution to each problem in the set.  Video solutions can be accessed by clicking on the link, or they can be accessed using the augmented reality (AR) app Aurasma (HP Reveal).
 
