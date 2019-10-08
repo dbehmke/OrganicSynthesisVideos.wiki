@@ -26,5 +26,8 @@ Click [here](https://github.com/dbehmke/OrganicSynthesisVideos/blob/master/Acces
 [Video Solution to Problem 4](https://www.youtube.com/watch?v=Hbwu5UgZ5ds)<br>
 ### Problem Set 5:
 [http://wiki.ggc.usg.edu/images/e/e7/ProblemSet5.pdf Problem Set 5]<br>
+[Video Solution to Problem 1](https://www.youtube.com/watch?v=xoLJR2s8_58)<br>
+[Video Solution to Problem 2](https://www.youtube.com/watch?v=uzth__YyJ0k)<br>
+[Video Solution to Problem 3](https://www.youtube.com/watch?v=iq8H8hByZeA)<br>
 
 
