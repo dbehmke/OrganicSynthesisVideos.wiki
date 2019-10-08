@@ -1,7 +1,7 @@
 # Organic Chemistry II Synthesis Problem Sets and Solution Videos
 The problem sets below are designed to help students learn the process of organic synthesis.  Each problem set is accompanied by a series of videos documenting the thought process and solution to each problem in the set.  Video solutions can be accessed by clicking on the link, or they can be accessed using the augmented reality (AR) app Aurasma (HP Reveal).
 
-Click [here]( to learn how to install the Aurasma (HP Reveal) App on your Android or iOS mobile device.  Once you have the app installed each problem within a problem set will serve as trigger to activate the associated video solution.  NOTE:  If the problem set contains clip art, aim your camera at the clip art image and slowly back out to make sure the correct video is triggered.
+Click [here](https://github.com/dbehmke/OrganicSynthesisVideos/blob/master/AccessingAurasma.pdf) to learn how to install the Aurasma (HP Reveal) App on your Android or iOS mobile device.  Once you have the app installed each problem within a problem set will serve as trigger to activate the associated video solution.  NOTE:  If the problem set contains clip art, aim your camera at the clip art image and slowly back out to make sure the correct video is triggered.
 
 ### Problem Set 1:
 [http://wiki.ggc.usg.edu/images/0/01/ProblemSet1.pdf Problem Set 1]<br>
