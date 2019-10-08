@@ -15,18 +15,16 @@ Click [here](https://github.com/dbehmke/OrganicSynthesisVideos/blob/master/Acces
 [Video Solution to Problem 4](https://www.youtube.com/watch?v=tXa5CP3MGy0)<br>
 ### Problem Set 3:
 [http://wiki.ggc.usg.edu/images/c/c1/ProblemSet3.pdf Problem Set 3]<br>
-[https://www.youtube.com/watch?v=onvCUldDZtQ Video Solution to Problem 1]<br>
-[https://www.youtube.com/watch?v=Ltc2umjl5_c Video Solution to Problem 2]<br>
-[https://www.youtube.com/watch?v=Olhs-qhHC4Y Video Solution to Problem 3]<br>
+[Video Solution to Problem 1](https://www.youtube.com/watch?v=onvCUldDZtQ)<br>
+[Video Solution to Problem 2](https://www.youtube.com/watch?v=Ltc2umjl5_c)<br>
+[Video Solution to Problem 3](https://www.youtube.com/watch?v=Olhs-qhHC4Y)<br>
 ### Problem Set 4:
 [http://wiki.ggc.usg.edu/images/1/10/ProblemSet4.pdf Problem Set 4]<br>
-[https://www.youtube.com/watch?v=yuEZp804uiE Video Solution to Problem 1]<br>
-[https://www.youtube.com/watch?v=mtAIt7NbBs8 Video Solution to Problem 2]<br>
-[https://www.youtube.com/watch?v=tJ9mtSQmfeU Video Solution to Problem 3]<br>
-[https://www.youtube.com/watch?v=Hbwu5UgZ5ds Video Solution to Problem 4]<br>
+[Video Solution to Problem 1](https://www.youtube.com/watch?v=yuEZp804uiE)<br>
+[Video Solution to Problem 2](https://www.youtube.com/watch?v=mtAIt7NbBs8)<br>
+[Video Solution to Problem 3](https://www.youtube.com/watch?v=tJ9mtSQmfeU)<br>
+[Video Solution to Problem 4](https://www.youtube.com/watch?v=Hbwu5UgZ5ds)<br>
 ### Problem Set 5:
 [http://wiki.ggc.usg.edu/images/e/e7/ProblemSet5.pdf Problem Set 5]<br>
-[https://www.youtube.com/watch?v=xoLJR2s8_58 Video Solution to Problem 1]<br>
-[https://www.youtube.com/watch?v=uzth__YyJ0k Video Solution to Problem 2]<br>
-[https://www.youtube.com/watch?v=iq8H8hByZeA Video Solution to Problem 3]<br>
+
 
